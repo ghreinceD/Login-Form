@@ -1,0 +1,82 @@
+body {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ height: 100vh;
+ background-color: #f7f6f8;
+ font-family: Arial, sans-serif;
+}
+.login-box {
+ background: white;
+ padding: 40px;
+ border-radius: 12px;
+ box-shadow: 0px 0px 20px rgba(11, 24, 58, 0.3);
+ width: 340px;
+ text-align: left;
+ transition: box-shadow 0.3s ease;
+}
+/* Add shadow when mouse enters the box */
+.login-box:hover {
+ box-shadow: 0px 0px 30px rgba(0, 148, 111, 0.712);
+}
+.login-box h2,
+.login-box h3 {
+ margin: 0;
+ font-weight: bold;
+ transition: color 0.3s;
+}
+/* Title */
+.login-box h2 {
+ font-size: 16px;
+ margin-bottom: 10px;
+ color: black;
+}
+.login-box h2:hover {
+ color: rgba(0, 148, 111, 0.712);
+}
+/* Subtitle "Login" */
+.login-box h3 {
+ font-size: 22px;
+ margin-bottom: 20px;
+ color: black;
+
+}
+/* Inputs */
+.login-box input {
+ width: 90%;
+ padding: 12px;
+ margin-bottom: 15px;
+ border: 1px solid #ccc;
+ border-radius: 6px;
+ font-size: 14px;
+ outline: none;
+ transition: border-color 0.3s, box-shadow 0.3s;
+}
+.login-box input:hover {
+ border-color: rgba(0, 148, 111, 0.712);
+ box-shadow: 0 0 6px rgba(0, 148, 111, 0.712);
+}
+.login-box input:focus {
+ border-color: rgba(0, 148, 111, 0.712);
+ box-shadow: 0 0 8px rgba(0, 148, 111, 0.712);
+}
+/* Button */
+.login-box button {
+ width: 100%;
+ padding: 12px;
+ border: 2px solid rgba(0, 148, 111, 0.712);
+ border-radius: 6px;
+ background-color: #f7f7f7;
+ color: hwb(240 1% 93%);
+ font-size: 16px;
+ cursor: pointer;
+ transition: background 0.3s, transform 0.1s;
+}
+.login-box button:hover {
+ background-color:rgba(0, 148, 111, 0.712);
+ color: white;
+}
+.login-box button:active {
+ transform: scale(0.97);
+ background-color: #0d2961;
+}
